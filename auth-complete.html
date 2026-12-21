@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>매장체크 이메일 인증</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f2f6f3;
+  font-family: sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+.card {
+  background: white;
+  border-radius: 24px;
+  padding: 36px 24px;
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 8px 30px #0000000d;
+}
+.logo {
+  color: #15803d;
+  font-size: 28px;
+  font-weight: bold;
+}
+h1 {
+  font-size: 23px;
+  margin-top: 30px;
+}
+p {
+  color: #647067;
+  line-height: 1.8;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="logo">✓ 매장체크</div>
+  <h1>이메일 인증 안내</h1>
+  <p>
+    이메일 인증을 진행해 주셔서 감사합니다.<br>
+    매장체크 앱으로 돌아가 로그인해 주세요.
+  </p>
+  <p>
+    로그인이 되지 않으면<br>
+    이메일 인증 상태를 다시 확인해 주세요.
+  </p>
+</div>
+<script>
+history.replaceState(null, "", location.pathname);
+</script>
+</body>
+</html>
